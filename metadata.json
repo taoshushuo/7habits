@@ -1,0 +1,6 @@
+{
+  "name": "高效能七个习惯交互学习与打卡",
+  "description": "基于《高效能人士的七个习惯》核心模型卡片拆解、知识测试与每日行动打卡手册",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
